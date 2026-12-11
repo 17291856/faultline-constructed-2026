@@ -103,8 +103,7 @@ const BrowserFrame: React.FC<{
   origin?: string;
 }> = ({ src, url, zoomFrom = 1.0, zoomTo = 1.05, origin = "center top" }) => {
   const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
-  const scale = interpolate(frame, [0, durationInFrames], [zoomFrom, zoomTo], {
+  const scale = interpolate(frame, [0, 450], [zoomFrom, zoomTo], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -181,7 +180,7 @@ export const HookScene: React.FC = () => {
   const subIn = spring({ frame: frame - 95, fps, config: { damping: 18 } });
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "56px 76px" }}>
+    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "56px 76px 120px" }}>
       <BlueprintBackdrop dark />
       <div
         style={{
@@ -294,7 +293,7 @@ export const DiagnosticDagScene: React.FC = () => {
   const panelIn = spring({ frame: frame - 10, fps, config: { damping: 18 } });
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px" }}>
+    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px 112px" }}>
       <BlueprintBackdrop />
       <div
         style={{
@@ -397,7 +396,7 @@ export const CounterexampleScene: React.FC = () => {
   const cardIn = spring({ frame: frame - 12, fps, config: { damping: 18 } });
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px" }}>
+    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px 112px" }}>
       <BlueprintBackdrop />
       <div
         style={{
@@ -496,7 +495,7 @@ export const CrossDomainScene: React.FC = () => {
   const topIn = spring({ frame: frame - 8, fps, config: { damping: 18 } });
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px" }}>
+    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px 112px" }}>
       <BlueprintBackdrop />
       <div
         style={{
@@ -600,7 +599,7 @@ export const BenchmarkScene: React.FC = () => {
   ];
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px" }}>
+    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "40px 56px 112px" }}>
       <BlueprintBackdrop />
       <div
         style={{
@@ -675,7 +674,7 @@ export const ClosingScene: React.FC = () => {
   const enter = spring({ frame: frame - 6, fps, config: { damping: 18 } });
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "64px 80px" }}>
+    <AbsoluteFill style={{ fontFamily: FONT_SANS, padding: "64px 80px 120px" }}>
       <BlueprintBackdrop dark />
       <div
         style={{

@@ -1,0 +1,84 @@
+{
+ "1": [
+  {
+   "start": 0.1,
+   "end": 5.39,
+   "text": "A student can ace the formula quiz, and still hold a broken mental model."
+  },
+  {
+   "start": 5.39,
+   "end": 8.763,
+   "text": "Flat quizzes only see the surface score."
+  }
+ ],
+ "2": [
+  {
+   "start": 0.1,
+   "end": 4.7,
+   "text": "FaultLine models prerequisites as a twelve-node Bayesian graph."
+  },
+  {
+   "start": 4.7,
+   "end": 12.109,
+   "text": "When a student fails a rare-disease question, the error propagates backward to the root fault: base-rate neglect."
+  },
+  {
+   "start": 12.109,
+   "end": 16.588,
+   "text": "Each next question is chosen for maximum information gain."
+  }
+ ],
+ "3": [
+  {
+   "start": 0.1,
+   "end": 6.822,
+   "text": "To repair it, the student faces a counterexample: one thousand people, one percent prevalence."
+  },
+  {
+   "start": 6.822,
+   "end": 13.919,
+   "text": "Fifty false alarms against ten true cases, so the real chance is only sixteen point seven percent."
+  },
+  {
+   "start": 13.919,
+   "end": 18.593,
+   "text": "A new transfer problem must be solved before the node is verified."
+  }
+ ],
+ "4": [
+  {
+   "start": 0.1,
+   "end": 10.271,
+   "text": "The same loop covers calculus and algorithms: eighteen misconceptions, three interactive labs, all running in the browser with no A P I keys."
+  }
+ ],
+ "5": [
+  {
+   "start": 0.1,
+   "end": 3.971,
+   "text": "We evaluate on five hundred simulated students."
+  },
+  {
+   "start": 3.971,
+   "end": 13.723,
+   "text": "FaultLine catches ninety-nine point seven percent of false mastery, in two point five two questions on average, versus eight for a flat quiz."
+  },
+  {
+   "start": 13.723,
+   "end": 18.411,
+   "text": "These are simulated learners, so a classroom pilot is next."
+  }
+ ],
+ "6": [
+  {
+   "start": 0.1,
+   "end": 1.731,
+   "text": "FaultLine."
+  },
+  {
+   "start": 1.731,
+   "end": 6.927,
+   "text": "Diagnose the prerequisite root, and never trust surface scores alone."
+  }
+ ]
+}
