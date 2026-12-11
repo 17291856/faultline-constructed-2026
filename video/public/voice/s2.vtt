@@ -1,12 +1,8 @@
 1
-00:00:00,100 --> 00:00:04,750
-FaultLine models prerequisites as a twelve-node Bayesian graph.
+00:00:00,050 --> 00:00:03,413
+Each question is chosen for maximum information gain.
 
 2
-00:00:04,700 --> 00:00:12,109
-When a student fails a rare-disease question, the error propagates backward to the root fault: base-rate neglect.
-
-3
-00:00:12,109 --> 00:00:16,588
-Each next question is chosen for maximum information gain.
+00:00:03,413 --> 00:00:10,889
+One wrong answer on a rare-disease problem, and the error propagates back through the graph, to the root fault: base-rate neglect.
 

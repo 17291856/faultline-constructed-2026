@@ -1,8 +1,8 @@
 1
-00:00:00,100 --> 00:00:05,440
+00:00:00,050 --> 00:00:05,036
 A student can ace the formula quiz, and still hold a broken mental model.
 
 2
-00:00:05,390 --> 00:00:08,763
-Flat quizzes only see the surface score.
+00:00:05,036 --> 00:00:08,545
+FaultLine finds the prerequisite that is actually broken.
 

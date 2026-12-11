@@ -1,12 +1,12 @@
 1
-00:00:00,100 --> 00:00:06,872
-To repair it, the student faces a counterexample: one thousand people, one percent prevalence.
+00:00:00,050 --> 00:00:05,288
+Instead of re-explaining the formula, FaultLine hands the student a counterexample.
 
 2
-00:00:06,822 --> 00:00:13,919
-Fifty false alarms against ten true cases, so the real chance is only sixteen point seven percent.
+00:00:05,288 --> 00:00:08,209
+One thousand people, one percent prevalence.
 
 3
-00:00:13,919 --> 00:00:18,593
-A new transfer problem must be solved before the node is verified.
+00:00:08,209 --> 00:00:15,480
+Fifty false alarms against ten real cases, so a positive test means only sixteen point seven percent.
 
