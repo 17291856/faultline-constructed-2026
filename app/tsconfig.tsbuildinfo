@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/conceptgraph.tsx","./src/components/diagnosticpanel.tsx","./src/components/evaluationlab.tsx","./src/components/repairsandbox.tsx","./src/engine/benchmark.ts","./src/engine/dag.ts","./src/engine/inference.ts"],"version":"5.9.3"}

@@ -1,0 +1,26 @@
+{
+  "name": "faultline-demo-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "60-second Remotion demo video for FaultLine (ConstructEd 2026)",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render src/index.ts FaultLineDemo out/faultline-demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
